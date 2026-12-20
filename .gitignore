@@ -1,0 +1,16 @@
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# 依赖与构建产物（当前项目为纯静态，无需构建）
+node_modules/
+dist/
+
+# 版权受限的背景音乐：自行准备有授权的音频后放在 assets/bgm.mp3
+assets/bgm.mp3
+
+# 本地导出 / 压缩包
+*.zip
